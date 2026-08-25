@@ -9,11 +9,11 @@ print-ready STLs.
 
 ## Pages
 
-1. [Getting started](Getting-Started.md) — online vs local, your first box in five minutes
-2. [Builder guide](Builder-Guide.md) — interface tour, shortcuts, generation modes
-3. [Elements reference](Elements-Reference.md) — every palette element and floor tool
-4. [Printing & assembly](Printing-and-Assembly.md) — print settings, FDM compensation, assembling inserts, buttons and USB-C
-5. [OpenSCAD reference](OpenSCAD-Reference.md) — CLI usage and every parameter
+1. [Getting started](Getting-Started) — online vs local, your first box in five minutes
+2. [Builder guide](Builder-Guide) — interface tour, shortcuts, generation modes
+3. [Elements reference](Elements-Reference) — every palette element and floor tool
+4. [Printing & assembly](Printing-and-Assembly) — print settings, FDM compensation, assembling inserts, buttons and USB-C
+5. [OpenSCAD reference](OpenSCAD-Reference) — CLI usage and every parameter
 
 ## The enclosure in one paragraph
 

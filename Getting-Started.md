@@ -47,4 +47,4 @@ the EN/FR chip in the header switches at any time.
 ## Printing in one line
 
 0.2 mm layers, 2–3 perimeters, 15 % infill, PLA or PETG, **no
-supports needed**. See [Printing & assembly](Printing-and-Assembly.md).
+supports needed**. See [Printing & assembly](Printing-and-Assembly).
